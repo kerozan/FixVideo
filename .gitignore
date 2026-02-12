@@ -1,0 +1,49 @@
+# ══════════════════════════════════════════
+# Radyo1959 FixVideo — .gitignore
+# ══════════════════════════════════════════
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Sanal Ortam ──
+venv/
+.venv/
+env/
+ENV/
+
+# ── IDE / Editör ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vs/
+
+# ── Ortam Değişkenleri ──
+.env
+
+# ── İşletim Sistemi ──
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ── FFmpeg İkili Dosyaları ──
+# External/ klasörüne koyulan ffmpeg, ffprobe, ffplay
+# ikili dosyaları repo'ya dahil edilmez (boyut çok büyük)
+External/*.exe
+External/*.dll
+
+# ── Çıkış / Geçici ──
+*.h264
+*.h265
+*_repaired.mp4
+Output/
+logs/
+*.log
